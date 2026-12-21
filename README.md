@@ -1,30 +1,30 @@
-# FTX Demos
+# FTX Demos — 20 Live Website Demos
 
-**20 live website demos**, published with GitHub Pages.
+Twenty professionally built demo websites, published with GitHub Pages.
 
-Browse the collection: https://faruk2135.github.io/ftx-demos/
+**Live index:** https://faruk2135.github.io/ftx-demos/
 
-| # | Demo | Link | Path |
-|---|---|---|---|
-| 1 | Anthony's Pizzeria — North Wales, PA, USA | [Live demo](https://faruk2135.github.io/ftx-demos/anthonys-pizzeria/) | `anthonys-pizzeria/` |
-| 2 | Bella Napoli Pizzeria — Bronx, NY, USA | [Live demo](https://faruk2135.github.io/ftx-demos/bella-napoli/) | `bella-napoli/` |
-| 3 | Charlie's On Main Pizza — Stoneham, MA, USA | [Live demo](https://faruk2135.github.io/ftx-demos/charlies-on-main/) | `charlies-on-main/` |
-| 4 | Cuzzy's Restaurant — Camden, ME, USA | [Live demo](https://faruk2135.github.io/ftx-demos/cuzzys-restaurant/) | `cuzzys-restaurant/` |
-| 5 | Delicio — Bexleyheath, London, UK | [Live demo](https://faruk2135.github.io/ftx-demos/delicio-bexleyheath/) | `delicio-bexleyheath/` |
-| 6 | Detroit Pizzeria Katy — Katy, TX, USA | [Live demo](https://faruk2135.github.io/ftx-demos/detroit-pizzeria-katy/) | `detroit-pizzeria-katy/` |
-| 7 | DeVivo's Eatery — Keller, TX, USA | [Live demo](https://faruk2135.github.io/ftx-demos/devivos-eatery/) | `devivos-eatery/` |
-| 8 | The Firewood Cafe — Vancouver, BC, Canada | [Live demo](https://faruk2135.github.io/ftx-demos/firewood-cafe/) | `firewood-cafe/` |
-| 9 | Francesca's Italian Restaurant — Burlington, NC, USA | [Live demo](https://faruk2135.github.io/ftx-demos/francescas-italian/) | `francescas-italian/` |
-| 10 | Gordo's Pizza — Duluth, GA, USA | [Live demo](https://faruk2135.github.io/ftx-demos/gordos-pizza/) | `gordos-pizza/` |
-| 11 | Little Niko's Pizzeria — Chaplin, CT, USA | [Live demo](https://faruk2135.github.io/ftx-demos/little-nikos/) | `little-nikos/` |
-| 12 | Mekong Cafe — Milwaukee, WI, USA | [Live demo](https://faruk2135.github.io/ftx-demos/mekong-cafe/) | `mekong-cafe/` |
-| 13 | Miano's Pizza and Catering — USA | [Live demo](https://faruk2135.github.io/ftx-demos/mianos-pizza/) | `mianos-pizza/` |
-| 14 | Old Town Pizza — Schaumburg, IL, USA | [Live demo](https://faruk2135.github.io/ftx-demos/old-town-pizza/) | `old-town-pizza/` |
-| 15 | On Fire Pizzeria — Butler, WA, Australia | [Live demo](https://faruk2135.github.io/ftx-demos/on-fire-pizzeria/) | `on-fire-pizzeria/` |
-| 16 | Paisano's Pizza — New Castle, DE, USA | [Live demo](https://faruk2135.github.io/ftx-demos/paisanos-pizza/) | `paisanos-pizza/` |
-| 17 | Palermo Pizzeria — Simi Valley, CA, USA | [Live demo](https://faruk2135.github.io/ftx-demos/palermo-simi-valley/) | `palermo-simi-valley/` |
-| 18 | Sam's Pizza Inc — Iowa City, IA, USA | [Live demo](https://faruk2135.github.io/ftx-demos/sams-pizza/) | `sams-pizza/` |
-| 19 | Sandwich Pizza House — Sandwich, MA, USA | [Live demo](https://faruk2135.github.io/ftx-demos/sandwich-pizza-house/) | `sandwich-pizza-house/` |
-| 20 | Spiro's Pizza & Pasta — Shoreline, WA, USA | [Live demo](https://faruk2135.github.io/ftx-demos/spiros-pizza/) | `spiros-pizza/` |
+| # | Demo | Live link |
+|---|------|-----------|
+| 1 | Anna & Mike's Pizza — Felton, DE | https://faruk2135.github.io/ftx-demos/anna-mikes-pizza/ |
+| 2 | Bread and Bretzel — Waterloo, ON | https://faruk2135.github.io/ftx-demos/bread-and-bretzel/ |
+| 3 | Cafe Bombay — Bristol, PA | https://faruk2135.github.io/ftx-demos/cafe-bombay/ |
+| 4 | Caked Coffee — Toronto, ON | https://faruk2135.github.io/ftx-demos/caked-coffee/ |
+| 5 | Don Pepe's Express — Edinburg, TX | https://faruk2135.github.io/ftx-demos/don-pepes-express/ |
+| 6 | Etna Green Cafe — Etna Green, IN | https://faruk2135.github.io/ftx-demos/etna-green-cafe/ |
+| 7 | European Bakery & Deli — Calgary, AB | https://faruk2135.github.io/ftx-demos/european-bakery-deli/ |
+| 8 | Forest Cafe — Lake Forest, CA | https://faruk2135.github.io/ftx-demos/forest-cafe/ |
+| 9 | Grand Café 241 — London, UK | https://faruk2135.github.io/ftx-demos/grand-cafe-241/ |
+| 10 | Havana Cuban Cafeteria — Summerfield, FL | https://faruk2135.github.io/ftx-demos/havana-cuban/ |
+| 11 | Hometown Oven — North Texas, TX | https://faruk2135.github.io/ftx-demos/hometown-oven/ |
+| 12 | Joe's Pizza Italian Cuisine — Fort Worth, TX | https://faruk2135.github.io/ftx-demos/joes-pizza-fort-worth/ |
+| 13 | Julie's Sweet Shoppe & Bakery — Conway, AR | https://faruk2135.github.io/ftx-demos/julies-sweet-shoppe/ |
+| 14 | Pampy's Cuban Bakery — Gainesville, FL | https://faruk2135.github.io/ftx-demos/pampys-bakery/ |
+| 15 | Positano Restaurant — Plymouth, UK | https://faruk2135.github.io/ftx-demos/positano-restaurant/ |
+| 16 | SDS Pizza & Subs — Oxford, OH | https://faruk2135.github.io/ftx-demos/sds-pizza/ |
+| 17 | Spatola's Pizza Paoli — Paoli, PA | https://faruk2135.github.io/ftx-demos/spatolas-pizza-paoli/ |
+| 18 | S&T Italian Market — Shorewood, IL | https://faruk2135.github.io/ftx-demos/st-italian-market/ |
+| 19 | Sweet Resilience Bakery & Café — Thunder Bay, ON | https://faruk2135.github.io/ftx-demos/sweet-resilience/ |
+| 20 | The Bakery — Sechelt, BC | https://faruk2135.github.io/ftx-demos/the-bakery-sechelt/ |
 
-Each demo lives in its own folder (`<slug>/index.html`) and is served at `https://faruk2135.github.io/ftx-demos/<slug>/`.
+Published with GitHub Pages from the `main` branch.

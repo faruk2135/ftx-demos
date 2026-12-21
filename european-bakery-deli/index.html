@@ -1,0 +1,122 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'>
+<title>European Bakery &amp; Deli — Calgary, AB</title><meta name=description content="Balkan bakery &amp; deli in Calgary, AB.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;600;800&display=swap" rel=stylesheet>
+<style>
+:root{--accent:#c4b5fd;--accent2:#5b21b6}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui;background:linear-gradient(160deg,#faf5ff 0%,#ffffff 55%,#e9d5ff 100%);color:#2b2118;overflow-x:hidden}
+#canvas-wrap{position:fixed;inset:0;z-index:0}#canvas-wrap canvas{display:block}
+.vignette{position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse at 75% 25%,#ffffff99,transparent 55%),radial-gradient(ellipse at center,transparent 55%,#ffffff66 100%)}
+nav{position:fixed;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:18px 6vw;z-index:10;background:linear-gradient(#fffdf7f2,#fffdf700)}
+.logo{color:var(--accent2);font-family:'Playfair Display';font-size:clamp(17px,2.4vw,24px)}.pill{background:var(--accent);color:#111;padding:10px 18px;border-radius:999px;font-weight:800;text-decoration:none}
+main{position:relative;z-index:2}
+.panel{min-height:100svh;display:grid;align-content:center;padding:120px 6vw 80px}
+.eyebrow{color:var(--accent2);letter-spacing:.25em;text-transform:uppercase;font-weight:800;font-size:13px}
+h1{font-family:'Playfair Display';font-size:clamp(48px,9vw,115px);line-height:.92;margin:14px 0;max-width:950px;text-shadow:none;color:#2b2118}
+h2{font-family:'Playfair Display';font-size:clamp(36px,6vw,68px);line-height:1;margin:10px 0;text-shadow:none;color:#2b2118}
+.sub{font-size:clamp(19px,2.5vw,28px);max-width:640px;color:#5b4a3a;text-shadow:none}
+.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}.btn{background:var(--accent2);color:#fff;padding:16px 28px;border-radius:999px;font-weight:800;text-decoration:none;transition:.3s}.btn:hover{transform:translateY(-3px)}.ghost{background:#ffffffcc;border:2px solid var(--accent2);color:var(--accent2);backdrop-filter:blur(8px)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;max-width:1100px}
+.card{background:linear-gradient(160deg,#ffffff,#fffdf7);border:1px solid #00000014;box-shadow:0 18px 45px #7c2d121f;color:#2b2118;border-radius:28px;padding:30px;backdrop-filter:blur(14px);transition:.35s}.card:hover{transform:translateY(-8px) rotate(-.5deg);border-color:var(--accent)}
+.icon{font-size:52px}.strip{background:var(--accent2);color:#fff;padding:20px 0;font-family:'Playfair Display';font-size:clamp(20px,3vw,34px);white-space:nowrap;overflow:hidden;position:relative;z-index:2}
+.strip span{display:inline-block;animation:marq 20s linear infinite}@keyframes marq{to{transform:translateX(-50%)}}
+footer{padding:40px 6vw;color:#5b4a3a;font-size:13px;position:relative;z-index:2;background:#ffffffb3}
+.scroll-hint{margin-top:44px;color:var(--accent2);font-size:13px;letter-spacing:.2em;text-transform:uppercase;animation:bob 2s ease-in-out infinite}@keyframes bob{50%{transform:translateY(8px)}}
+@media(max-width:640px){.panel{padding-top:100px}}
+
+/* v2 images+motion+mobile fix */
+.hero-img{position:absolute;inset:0;z-index:-1;overflow:hidden;border-radius:0}
+.hero-img img{width:100%;height:100%;object-fit:cover;animation:kenburns 18s ease-in-out infinite alternate;filter:saturate(1.15)}
+@keyframes kenburns{from{transform:scale(1.02) translateX(0)}to{transform:scale(1.18) translateX(-2.5%)}}
+.sec-hero{position:relative;color:#fff}
+.sec-hero::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(20,10,5,.78) 0%,rgba(20,10,5,.45) 55%,rgba(20,10,5,.12) 100%)}
+.sec-hero h1,.sec-hero .sub{color:#fff!important;text-shadow:0 3px 24px rgba(0,0,0,.45)}
+.sec-hero .eyebrow{color:#ffd166!important}
+.float-card{position:absolute;right:5vw;bottom:9vh;width:min(300px,62vw);border-radius:24px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.45);border:4px solid #fff;animation:floaty 5s ease-in-out infinite;z-index:3}
+.float-card img{width:100%;height:200px;object-fit:cover;display:block}
+@keyframes floaty{50%{transform:translateY(-16px) rotate(-1.5deg)}}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;max-width:1100px}
+.gallery figure{margin:0;border-radius:26px;overflow:hidden;position:relative;box-shadow:0 20px 50px rgba(60,30,10,.25);transition:.4s}
+.gallery figure:hover{transform:translateY(-8px) scale(1.02)}
+.gallery img{width:100%;height:280px;object-fit:cover;display:block;transition:.6s}
+.gallery figure:hover img{transform:scale(1.12) rotate(1deg)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 18px 14px;color:#fff;font-weight:800;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+.card .card-img{width:calc(100% + 60px);margin:-30px -30px 18px;height:170px;object-fit:cover;display:block}
+@media(max-width:640px){
+ h1{font-size:clamp(38px,11.5vw,54px)!important;max-width:100%;overflow-wrap:break-word}
+ h2{font-size:clamp(30px,9vw,42px)!important}
+ .eyebrow{letter-spacing:.14em;font-size:11px;line-height:1.7}
+ .panel{padding:96px 5vw 60px;overflow:hidden}
+ .sub{font-size:18px;max-width:100%}
+ nav{padding:14px 5vw}.logo{font-size:16px;max-width:68vw}
+ .float-card{display:none}
+ #canvas-wrap{opacity:.35}
+ .cards{grid-template-columns:1fr}
+ .gallery{grid-template-columns:1fr}.gallery img{height:230px}
+}
+
+/* v2fix */
+.panel{grid-template-columns:minmax(0,1fr)}
+.panel>*{min-width:0;max-width:100%}
+.hero-img{z-index:0!important}
+.sec-hero::after{z-index:1;pointer-events:none}
+.sec-hero>*:not(.hero-img){position:relative;z-index:2}
+.sec-hero .float-card{position:absolute;z-index:3}
+h1,h2,.sub,.eyebrow{overflow-wrap:break-word}
+@media(max-width:640px){.pill{padding:8px 14px;font-size:14px;flex:none}.btns{gap:10px}.btn{padding:14px 20px}}
+</style></head><body>
+<div id=canvas-wrap></div><div class=vignette></div>
+<nav><div class=logo>🥖 European Bakery &amp; Deli</div><a class=pill href="mailto:infoeurobakery@gmail.com">Contact</a></nav>
+<main id=scene-wrapper>
+<header class="panel sec-hero"><!--v2--><div class=hero-img><img src="img/img1.jpg" alt=""></div><div class=float-card><img src="img/img2.jpg" alt=""></div><!--/v2--><p class=eyebrow>Calgary, AB · Second-generation family owned</p><h1>European Bakery &amp; Deli</h1><p class=sub>Balkan bakery &amp; deli — made with care, served fresh for our community.</p>
+<div class=btns><a class=btn href="mailto:infoeurobakery@gmail.com">Order / Contact</a><a class="btn ghost" href="#known">Explore ↓</a></div><p class=scroll-hint>Scroll — watch it turn ↓</p></header>
+<div class=strip><span>Balkan bakery &amp; deli ✦ Second-generation family owned ✦ Calgary, AB ✦ Balkan bakery &amp; deli ✦ Second-generation family owned ✦ Calgary, AB ✦&nbsp;</span></div>
+<section class="panel sec-known" id=known><p class=eyebrow>Signature</p><h2>What we're known for</h2><div class=cards><article class=card><!--v2--><img class=card-img src="img/img1.jpg" alt=""><!--/v2--><div class=icon>🥖</div><h3>Balkan Baking</h3><p>Fresh, family-made and ready to enjoy. Contact us for today's selection and ordering.</p></article><article class=card><!--v2--><img class=card-img src="img/img2.jpg" alt=""><!--/v2--><div class=icon>🥖</div><h3>Deli Favourites</h3><p>Fresh, family-made and ready to enjoy. Contact us for today's selection and ordering.</p></article><article class=card><!--v2--><img class=card-img src="img/img3.jpg" alt=""><!--/v2--><div class=icon>🥖</div><h3>Family Recipes</h3><p>Fresh, family-made and ready to enjoy. Contact us for today's selection and ordering.</p></article></div></section>
+<section class="panel sec-why"><p class=eyebrow>Why locals love us</p><h2>Second-generation family owned</h2><div class=cards>
+<article class=card><h3>❤️ Second-generation family owned</h3><p>A local business built on care, quality and community.</p></article>
+<article class=card><h3>✨ Fresh Daily</h3><p>Prepared fresh — no shortcuts, just honest flavour.</p></article>
+<article class=card><h3>📲 Easy Ordering</h3><p>One tap to contact us. No PDF menus, no hunting for details.</p></article>
+</div></section>
+<section class="panel sec-real" id="real-menu"><p class=eyebrow>From their real menu &amp; story</p><h2>Balkan baking, made by hand</h2><p class=sub>This second-generation family bakery in Calgary makes its goods by hand from start to finish, bringing the flavours its owners grew up on to 17 Avenue SW — eat in or take out.</p><div class=cards>
+<article class=card><div class=icon>🥧</div><h3>Burek &amp; chevaps</h3><p>Hand-crafted burek, including cheese and spinach, and hot chevaps served in pitalka with sour cream and onions — the dishes regulars on their site start with.</p></article>
+<article class=card><div class=icon>🍞</div><h3>Breads &amp; small bakes</h3><p>Fresh loaves including Nordic rye, pitalka, sesame simit, pretzels, crescent rolls, cheese buns, Nutella buns and apple danish.</p></article>
+<article class=card><div class=icon>🍰</div><h3>Cakes, coffee &amp; groceries</h3><p>Pastries and cakes such as tres leches, fresh coffee, and shelves of international groceries, jams and European sweets.</p></article>
+<article class=card><div class=icon>📍</div><h3>Find them</h3><p>160-515 17 Avenue Southwest, Calgary, AB T2S 0A9. Listed hours: Tuesday–Saturday 9:00 AM–7:00 PM, Sunday 9:00 AM–5:00 PM.</p></article>
+</div></section>
+<section class="panel sec-cta" style="text-align:center;justify-items:center"><p class=eyebrow>Calgary, AB</p><h2>Hungry? Let's talk.</h2><p class=sub>European Bakery &amp; Deli · Calgary, AB</p><a class=btn href="mailto:infoeurobakery@gmail.com">Email European Bakery &amp; Deli</a></section>
+</main>
+<footer>Concept demo prepared by FTX AI Video Maker — not the official website. Details to be confirmed with the business.</footer>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.js"}}</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script type="module">
+import * as THREE from 'three';
+const wrap=document.getElementById('canvas-wrap');
+let renderer;try{renderer=new THREE.WebGLRenderer({antialias:true,alpha:true})}catch(e){wrap.style.background='radial-gradient(circle at 70% 30%,#c4b5fd55,#faf5ff 65%)';throw e}
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setSize(innerWidth,innerHeight);wrap.appendChild(renderer.domElement);
+const scene=new THREE.Scene();scene.fog=new THREE.FogExp2(0x080706,0.045);
+const camera=new THREE.PerspectiveCamera(45,innerWidth/innerHeight,.1,100);camera.position.set(0,0.4,8);
+scene.add(new THREE.AmbientLight(0xffffff,.55));
+const key=new THREE.DirectionalLight(0xffffff,2.2);key.position.set(4,6,6);scene.add(key);
+const glow=new THREE.PointLight(new THREE.Color('#c4b5fd'),60,30);glow.position.set(-4,2,3);scene.add(glow);
+// Procedural hero object: glossy torus "plate/ring" + glass core + orbiting spheres (swap with .glb model later)
+const group=new THREE.Group();scene.add(group);
+const ring=new THREE.Mesh(new THREE.TorusGeometry(1.9,.42,32,120),new THREE.MeshPhysicalMaterial({color:new THREE.Color('#5b21b6'),roughness:.18,metalness:.1,clearcoat:1}));group.add(ring);
+const core=new THREE.Mesh(new THREE.SphereGeometry(1.05,48,48),new THREE.MeshPhysicalMaterial({color:new THREE.Color('#c4b5fd'),roughness:.08,metalness:.35,clearcoat:1,emissive:new THREE.Color('#c4b5fd'),emissiveIntensity:.18}));group.add(core);
+const orbs=[];for(let i=0;i<14;i++){const o=new THREE.Mesh(new THREE.SphereGeometry(.09+Math.random()*.14,20,20),new THREE.MeshStandardMaterial({color:i%2?new THREE.Color('#c4b5fd'):0xffffff,roughness:.25,emissive:new THREE.Color('#c4b5fd'),emissiveIntensity:.35}));const a=i/14*Math.PI*2;o.position.set(Math.cos(a)*3,Math.sin(a)*1.6,(Math.random()-.5)*1.5);group.add(o);orbs.push(o)}
+const pts=new THREE.BufferGeometry();const N=900,pos=new Float32Array(N*3);for(let i=0;i<N*3;i++)pos[i]=(Math.random()-.5)*22;pts.setAttribute('position',new THREE.BufferAttribute(pos,3));
+scene.add(new THREE.Points(pts,new THREE.PointsMaterial({color:new THREE.Color('#c4b5fd'),size:.035,transparent:true,opacity:.75})));
+group.position.x=innerWidth>800?2.1:0;if(innerWidth<=800)group.scale.setScalar(.62);
+// Lenis smooth scroll + GSAP ScrollTrigger camera waypoints (scrub 1.2, per skill)
+const lenis=new Lenis({smoothWheel:true});lenis.on('scroll',ScrollTrigger.update);
+gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);gsap.registerPlugin(ScrollTrigger);
+const tl=gsap.timeline({scrollTrigger:{trigger:'#scene-wrapper',start:'top top',end:'bottom bottom',scrub:1.2}});
+tl.to(camera.position,{x:-1.6,y:1.1,z:6.2,duration:1,ease:'none'},0).to(group.rotation,{y:Math.PI*1.2,x:.5,duration:1,ease:'none'},0).to(group.position,{x:innerWidth>800?-2.1:0,duration:1,ease:'none'},0)
+  .to(camera.position,{x:1.4,y:-.6,z:5.2,duration:1,ease:'none'},1).to(group.rotation,{y:Math.PI*2.4,x:-.3,duration:1,ease:'none'},1).to(group.position,{x:innerWidth>800?2.1:0,duration:1,ease:'none'},1)
+  .to(camera.position,{x:0,y:.3,z:7.4,duration:1,ease:'none'},2).to(group.rotation,{y:Math.PI*3.6,x:.15,duration:1,ease:'none'},2).to(group.position,{x:0,y:.9,duration:1,ease:'none'},2).to(core.scale,{x:1.25,y:1.25,z:1.25,duration:1,ease:'none'},2);
+document.querySelectorAll('.panel h1,.panel h2,.card').forEach(el=>gsap.from(el,{opacity:0,y:44,duration:.9,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 86%'}}));
+let visible=true;new IntersectionObserver(e=>visible=e[0].isIntersecting).observe(wrap);
+const clock=new THREE.Clock();
+(function animate(){requestAnimationFrame(animate);if(!visible)return;const t=clock.getElapsedTime();core.position.y=Math.sin(t*1.2)*.12;ring.rotation.z=t*.12;orbs.forEach((o,i)=>o.position.y+=Math.sin(t*1.6+i)*.0016);camera.lookAt(0,0,0);renderer.render(scene,camera)})();
+let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);renderer.setPixelRatio(Math.min(devicePixelRatio,2))},150)});
+</script></body></html>
